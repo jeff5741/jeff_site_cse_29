@@ -1,6 +1,6 @@
 # Welcome to Jeffer's CSE 29 Site!
 
-This is **all about me**—built for *UCSD CSE 29 (Fall 2026)* using <u>GitHub Pages</u>!
+This is **all about me** this is built for *UCSD CSE 29 (Fall 2026)* using <u>GitHub Pages</u>!
 
 ![A delicious cake](./cake.jpg)
 
