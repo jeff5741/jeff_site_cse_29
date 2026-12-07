@@ -6,6 +6,13 @@
 ## Favorites
 
 * **Favorite CSE 29 topic:** UTF-8
+
+<details>
+<summary>Click here for a secret CSE 29 fact 👀</summary>
+<br>
+UTF-8 is awesome until you forget the null terminator!
+</details>
+
 * **Favorite UCSD class:** CSE 29
 * **Favorite food:** *sushi*
 * **Favorite drink:** **Orange juice**
